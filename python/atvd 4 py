@@ -1,0 +1,10 @@
+# Verificando frete grátis
+valor = float(input("Digite o valor da compra: "))
+
+cliente_vip = input("Voce e cliente VIP? (s/n): ")
+
+# condição: frete grátis para compras acima de 100 ou clientes VIP
+if valor > 100 or cliente_vip == "s":
+    print("você tem direito a frete grátis!")
+else:
+    print("você não tem direito a frete grátis.")

@@ -1,0 +1,9 @@
+# Lendo idade e carteirinha
+idade = int(input("Digite sua idade: "))
+carteirinha = input("Voce tem carteirinha de estudante? (s/n): ")
+
+# Precisa ter MAIS de 12 anos E carteirinha de estudante
+if idade > 12 and carteirinha == "s":
+    print("entrada permitida com meia-entrada!")
+else:
+    print("entrada permitida somente com ingresso inteiro")

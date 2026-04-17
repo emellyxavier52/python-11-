@@ -1,0 +1,17 @@
+# Exercicio 4: Conceito da nota
+nota = float(input("Digite a nota: "))
+print("=====================================")
+print("        CLASSIFICACAO DE NOTA        ")
+print("=====================================")
+
+notq = float(input("digite a nota do aluno de (0 a 10): "))
+
+if nota >= 9:
+    print("Conceito A")
+elif nota >= 7:
+    print("Conceito B")
+elif nota >= 5:
+    print("Conceito C")
+else:
+    print("Conceito D")
+print("=====================================")
